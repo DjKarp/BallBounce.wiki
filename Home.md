@@ -1,3 +1,5 @@
+Затраченное время - около 5ти часов;
+
 Игровой ролик  - [Видео YouTube](https://youtu.be/aG-MYgdKrks)
 
 Cсылка на apk - [BallBounce_01.apk](https://yadi.sk/d/8S7ChWUD6swpBA)
